@@ -17,6 +17,6 @@
     "moment": "^2.29.4",
     "random": "^4.1.0",
     "random-js": "^2.1.0",
-    "simple-git": "^3.20.0"
+    "simple-git": "^3.32.3"
   }
 }
